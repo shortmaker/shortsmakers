@@ -6,7 +6,7 @@
 
 Один файл, всё нужное уже внутри. Права администратора не нужны.
 
-Сайт: https://www.shortmake.com
+Сайт: https://shortsmaker-beta.vercel.app
 
 ---
 
